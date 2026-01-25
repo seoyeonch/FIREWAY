@@ -2,7 +2,7 @@ set terminal pdfcairo size 20cm,12cm enhanced color font "Helvetica,12"
 set grid
 set datafile separator whitespace
 
-set output sprintf("diff_multi.pdf", t)
+set output sprintf("graph.pdf", t)
 
 set multiplot layout 2,4 title "Temporal Comparison of Left–Right Wall Temperatures ΔT: R107 vs R113" font ",14"
 
