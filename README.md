@@ -19,7 +19,7 @@ to calibrate evacuation guidance thresholds.
 - Simulation: FDS (Fire Dynamics Simulator)
 - Backend Logic: Python
 
-## Architecture
+## Flow Chart
 ![flow_chart](hardware/flow_chart.png)
 
 ## Demo Video
