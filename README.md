@@ -19,6 +19,13 @@ to calibrate evacuation guidance thresholds.
 - Simulation: FDS (Fire Dynamics Simulator)
 - Backend Logic: Python
 
+### Hardware Design & Assembly
+- Designed custom power and sensor interface circuits considering
+  voltage levels (5V / 3.3V), current consumption, and battery capacity.
+- Integrated gas sensors, thermal camera, gyroscope, and Raspberry Pi
+  into a unified embedded system.
+- Performed all soldering and wiring for hardware components.
+
 ## Flow Chart
 ![flow_chart](hardware/flow_chart.png)
 
