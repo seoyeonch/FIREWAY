@@ -34,7 +34,7 @@ to calibrate evacuation guidance thresholds.
 A short demonstration of the FIREWAY system
 operating under simulated fire conditions:
 
-🎥 https://drive.google.com/file/d/1QvAWVWfQWIwN2-J06xLrFzEgT0IdJYMM/view?usp=share_link
+🎥 https://drive.google.com/file/d/1Y1RhmbkpjEhJCAFClcoiqueqf_rCsRHp/view?usp=sharing
 
 
 ## How It Works
